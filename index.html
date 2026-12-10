@@ -3,252 +3,51 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Diana Oliván</title>
-<meta name="description" content="Diana Oliván: analytics and product. MMA student at McGill. Projects written as short product briefs.">
-<meta name="theme-color" content="#2B45A6">
-<link rel="preload" href="fonts/young-serif.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/schibsted.woff2" as="font" type="font/woff2" crossorigin>
-<style>
-  @font-face{font-family:"Young Serif";src:url(fonts/young-serif.woff2) format("woff2");font-weight:400;font-display:swap}
-  @font-face{font-family:"Schibsted";src:url(fonts/schibsted.woff2) format("woff2");font-weight:400 900;font-display:swap}
-
-  :root{
-    --petroleo:#2B45A6;   /* petrol blue: hero, headings */
-    --tinta:#16242B;      /* text */
-    --piedra:#F0ECE3;     /* warm stone background */
-    --papel:#FAF8F3;      /* brief surface */
-    --ocre:#A86A12;       /* earth accent: results */
-    --olivo:#5E6B3F;      /* earth secondary: status */
-    --gris:#5B666B;       /* muted text */
-    --linea:#D6D2C8;
-    --serif:"Young Serif",Georgia,serif;
-    --sans:"Schibsted",-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
-  }
-  *{box-sizing:border-box}
-  html{-webkit-text-size-adjust:100%}
-  body{margin:0;background:var(--piedra);color:var(--tinta);font:400 1.0625rem/1.6 var(--sans)}
-  a{color:var(--petroleo);text-decoration-thickness:1px;text-underline-offset:3px}
-  a:hover{text-decoration-thickness:2px}
-  a:focus-visible{outline:2px solid var(--ocre);outline-offset:3px;border-radius:2px}
-  .wrap{max-width:46rem;margin:0 auto;padding:0 1.5rem}
-
-  /* hero: the cover page of a spec */
-  .portada{background:var(--petroleo);color:#EEF2F1;padding:4.5rem 0 3rem}
-  .portada a{color:#fff}
-  .doc{font:500 .9rem/1 var(--sans);color:#B9C4EC;margin:0 0 1.1rem}
-  h1{font:400 clamp(3rem,10vw,5.2rem)/.95 var(--serif);letter-spacing:-.015em;margin:0 0 1.6rem;color:#fff}
-  .resumen{font-size:1.25rem;line-height:1.5;max-width:36rem;margin:0 0 2.2rem;color:#E4ECEB}
-  .meta{display:grid;grid-template-columns:8.5rem 1fr;gap:.55rem 1rem;margin:0;padding:1.4rem 0 0;border-top:1px solid #ffffff2e;font-size:.98rem}
-  .meta dt{color:#B9C4EC}
-  .meta dd{margin:0}
-  .abierta{display:inline-flex;align-items:center;gap:.5rem}
-  .abierta::before{content:"";flex:none;width:.5rem;height:.5rem;border-radius:50%;background:#F2C46D}
-  .meta .links a{margin-right:1.1rem}
-
-  /* sections */
-  section{padding-top:4rem}
-  h2{font:400 1.75rem/1.15 var(--serif);color:var(--petroleo);margin:0 0 .5rem}
-  .intro{color:var(--gris);margin:0 0 1.8rem;max-width:36rem}
-
-  /* project briefs */
-  .brief{background:var(--papel);border:1px solid var(--linea);border-radius:6px;padding:1.6rem 1.7rem 1.4rem;margin:0 0 1.25rem}
-  .brief header{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;margin:0 0 1.1rem}
-  .brief h3{font:650 1.2rem/1.3 var(--sans);margin:0;letter-spacing:-.005em}
-  .cuando{font-size:.9rem;color:var(--gris);white-space:nowrap}
-  .campos{display:grid;grid-template-columns:7rem 1fr;gap:.55rem 1.2rem;margin:0}
-  .campos dt{font-size:.88rem;font-weight:600;color:var(--gris);padding-top:.12rem}
-  .campos dd{margin:0}
-  .campos .resultado{color:var(--ocre);font-weight:600}
-  .estado{display:inline-block;font-size:.82rem;font-weight:600;color:var(--olivo);border:1px solid currentColor;border-radius:1rem;padding:.05rem .55rem}
-  .brief .repo{display:inline-block;margin-top:1rem;font-weight:600;font-size:.95rem}
-
-  /* changelog */
-  .changelog{list-style:none;margin:0;padding:0;border-left:2px solid var(--linea)}
-  .changelog li{position:relative;padding:0 0 1.5rem 1.6rem}
-  .changelog li::before{content:"";position:absolute;left:-6px;top:.45rem;width:10px;height:10px;border-radius:50%;background:var(--piedra);border:2px solid var(--petroleo)}
-  .changelog li.actual::before{background:var(--petroleo)}
-  .version{font:600 .9rem/1.4 var(--sans);color:var(--gris)}
-  .cambio{font-weight:600;margin:.1rem 0 .15rem}
-  .detalle{color:var(--gris);margin:0}
-
-  .lista{list-style:none;margin:0;padding:0}
-  .lista li{display:grid;grid-template-columns:7.5rem 1fr;gap:1rem;padding:.4rem 0}
-  .lista .f{color:var(--gris);font-size:.95rem;padding-top:.08rem}
-
-  .afuera{font:400 1.3rem/1.5 var(--serif);color:var(--tinta);max-width:38rem}
-
-  footer{margin-top:5rem;border-top:1px solid var(--linea);padding:2rem 0 3rem;color:var(--gris);font-size:.95rem}
-  footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
-
-
-  /* desktop: use the width */
-  @media (min-width:960px){
-    body{font-size:1.125rem}
-    .wrap{max-width:74rem;padding:0 3rem}
-    .portada{padding:5.5rem 0 4.5rem}
-    .portada .wrap{display:grid;grid-template-columns:1.15fr 1fr;gap:4rem;align-items:end}
-    .portada .meta{border-top:0;border-left:1px solid #ffffff2e;padding:0 0 0 2.5rem;grid-template-columns:7rem 1fr}
-    .resumen{margin-bottom:0}
-    .head-sec{display:grid;grid-template-columns:1fr 1.4fr;gap:4rem;align-items:end;margin-bottom:2rem}
-    .head-sec h2{font-size:2.1rem;margin:0}
-    .head-sec .intro{margin:0}
-    .briefs{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;align-items:stretch}
-    .brief{margin:0}
-    .briefs .brief:first-child{grid-column:1/-1;padding:2rem 2.2rem}
-    .briefs .brief:first-child h3{font-size:1.4rem}
-    .briefs .brief:first-child .campos{grid-template-columns:8rem 1fr;max-width:52rem}
-    .dos{display:grid;grid-template-columns:1.2fr 1fr;gap:5rem}
-    .dos > section{padding-top:4.5rem}
-  }
-
-  @media (max-width:600px){
-    .portada{padding-top:3rem}
-    .resumen{font-size:1.12rem}
-    .meta,.campos,.lista li{grid-template-columns:1fr;gap:0}
-    .meta dd,.campos dd{margin-bottom:.6rem}
-    .brief{padding:1.3rem 1.2rem}
-    .brief header{flex-direction:column;gap:.1rem}
-  }
-</style>
+<title>Diana Oliván — Product × Analytics</title>
+<meta name="description" content="Diana Oliván: product and analytics. MMA at McGill, former project manager shipping software in Mexico.">
+<meta property="og:title" content="Diana Oliván — Product × Analytics">
+<meta property="og:description" content="Diana Oliván: product and analytics. MMA at McGill, former project manager shipping software in Mexico.">
+<meta name="theme-color" content="#05080c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305080c'/%3E%3Crect x='3' y='3' width='4' height='4' fill='%233ef0a0'/%3E%3Crect x='9' y='3' width='4' height='4' fill='%23123024'/%3E%3Crect x='3' y='9' width='4' height='4' fill='%23163a2b'/%3E%3Crect x='9' y='9' width='4' height='4' fill='%23ffb547'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-
-<header class="portada">
-  <div class="wrap">
-    <div>
-      <p class="doc">Product brief, last updated Nov 2026</p>
-      <h1>Diana Oliván</h1>
-      <p class="resumen">I work between business and tech teams. I find out what people actually need, turn it into something a team can build, and measure whether it worked.</p>
-    </div>
-    <dl class="meta">
-      <dt>Now</dt><dd>Master of Management in Analytics, McGill</dd>
-      <dt>Before</dt><dd>Almost five years managing software products and impact programs in Mexico</dd>
-      <dt>Based in</dt><dd>Montréal, from Sonora, Mexico</dd>
-      <dt>Status</dt><dd><span class="abierta">Open to summer 2027 internships in analytics, consulting or product</span></dd>
-      <dt>Contact</dt><dd class="links"><a href="mailto:diana.olivangutierrez@mail.mcgill.ca">Email</a><a href="https://www.linkedin.com/in/dianaolivan/">LinkedIn</a><a href="https://github.com/dianaolig8">GitHub</a></dd>
-    </dl>
+<canvas id="field" aria-hidden="true"></canvas>
+<div class="corner tl"></div><div class="corner tr"></div><div class="corner bl"></div><div class="corner br"></div>
+<header class="bar home-bar"><a class="home" href="">DIANA_OLIVÁN // FIELD MAP v2026.12</a><nav><a href="projects/">/projects</a><a href="about/">/about</a><a href="resume.pdf">/résumé</a><a href="contact/">/contact</a></nav></header>
+<main class="home-main">
+  <div class="hero-title">
+    <h1>Diana<br>Oliván<span>.</span></h1>
+    <p>I map what people need into things teams can build, then measure if it worked. Product × analytics, MMA at McGill, five years shipping software in Mexico. <span class="blink"></span></p>
   </div>
-</header>
-
-<main class="wrap">
-
-  <section aria-labelledby="h-briefs">
-    <div class="head-sec">
-      <h2 id="h-briefs">Projects, written as briefs</h2>
-      <p class="intro">I spent years writing requirements for other people's products, so here are mine in the same format: the problem, who it's for, what I did and what happened.</p>
-    </div>
-    <div class="briefs">
-
-    <article class="brief">
-      <header><h3>Can a start-of-term survey predict student depression?</h3><span class="cuando">Fall 2026</span></header>
-      <dl class="campos">
-        <dt>Problem</dt><dd>A one-time depression screening at the start of term misses students who get worse later.</dd>
-        <dt>For</dt><dd>University wellness services, as a screening aid, not a diagnosis</dd>
-        <dt>What I did</dt><dd>Exploratory analysis, data preparation and model fine-tuning in a team of 7 at McGill</dd>
-        <dt>Result</dt><dd class="resultado">49% lower prediction error than a naive baseline, on a pilot of only 38 students</dd>
-      </dl>
-      <a class="repo" href="https://github.com/dianaolig8/spark-check">See the repo</a>
-    </article>
-
-    <article class="brief">
-      <header><h3>Demand forecasting for Michelin</h3><span class="cuando">2026–2027</span></header>
-      <dl class="campos">
-        <dt>Problem</dt><dd>Michelin's Metro Tire unit needs more accurate demand forecasts to plan inventory.</dd>
-        <dt>For</dt><dd>Michelin, through the McGill MMA capstone</dd>
-        <dt>What I do</dt><dd>Lead the team as solution architect, comparing statistical and machine learning forecasting models</dd>
-        <dt>Result</dt><dd><span class="estado">In progress</span></dd>
-      </dl>
-    </article>
-
-    <article class="brief">
-      <header><h3>WFacturas</h3><span class="cuando">Inowu, 2024–2026</span></header>
-      <dl class="campos">
-        <dt>Problem</dt><dd>Restaurants and small businesses lose hours every week on invoicing and admin work.</dd>
-        <dt>For</dt><dd>70+ restaurants and small businesses in Mexico</dd>
-        <dt>What I did</dt><dd>Managed the product from requirements to launch, translating client needs for the development team</dd>
-        <dt>Result</dt><dd class="resultado">30% less time spent on invoicing and administrative tasks</dd>
-      </dl>
-    </article>
-
-    <article class="brief">
-      <header><h3>VotoMétrica</h3><span class="cuando">Inowu, 2024–2026</span></header>
-      <dl class="campos">
-        <dt>Problem</dt><dd>Public voting data is hard to collect and hard to read.</dd>
-        <dt>For</dt><dd>Election transparency in Mexico and Spain</dd>
-        <dt>What I did</dt><dd>Managed delivery of the Python platform that collects and visualizes the data</dd>
-        <dt>Result</dt><dd class="resultado">Used in elections in two countries</dd>
-      </dl>
-    </article>
-
-    <article class="brief">
-      <header><h3>Shell LiveWIRE Mexico</h3><span class="cuando">New Ventures, 2021–2023</span></header>
-      <dl class="campos">
-        <dt>Problem</dt><dd>Social and environmental impact startups need investors and partners, and the program needed to prove its impact.</dd>
-        <dt>For</dt><dd>Two cohorts of 25 entrepreneurs</dd>
-        <dt>What I did</dt><dd>Designed and ran the program, and built a KPI dashboard in Excel, Airtable and Typeform to track investment raised, jobs and sales growth</dd>
-        <dt>Result</dt><dd class="resultado">Recognized as one of Shell LiveWIRE's top implementing partners across 18 countries</dd>
-      </dl>
-    </article>
-    </div>
+  <section class="objs" aria-label="Projects">
+    <h3><span>OBJECTIVES</span><span>10 FOUND</span></h3>
+    <div class="list"><a class="obj" href="projects/skymap/" data-x="0.33" data-y="0.22" data-n="OBJ-01">
+<div class="id">OBJ-01 · <span style="color:#5aa7ff">■</span> DEEP LEARNING</div><div class="n">SkyMap</div><div class="q">What do satellite images show about investment in a city&#x27;s neighbourhoods?</div></a><a class="obj" href="projects/nobully/" data-x="0.52" data-y="0.18" data-n="OBJ-02">
+<div class="id">OBJ-02 · <span style="color:#5aa7ff">■</span> NLP</div><div class="n">NoBully</div><div class="q">Can we flag cyberbullying before a moderator has to read it all?</div></a><a class="obj" href="projects/flowbridge/" data-x="0.22" data-y="0.4" data-n="OBJ-03">
+<div class="id">OBJ-03 · <span style="color:#ffb547">■</span> STATISTICS</div><div class="n">FlowBridge</div><div class="q">Which cross-border goods get pricier when tariffs change?</div></a><a class="obj" href="projects/spark-check-app/" data-x="0.44" data-y="0.36" data-n="OBJ-04">
+<div class="id">OBJ-04 · <span style="color:#5aa7ff">■</span> MLOPS</div><div class="n">Spark Check, the app</div><div class="q">How do you take a notebook model to production?</div></a><a class="obj" href="projects/spark-check/" data-x="0.6" data-y="0.3" data-n="OBJ-05">
+<div class="id">OBJ-05 · <span style="color:#5aa7ff">■</span> MACHINE LEARNING</div><div class="n">Spark Check</div><div class="q">Can a start-of-term survey flag students at risk by finals?</div></a><a class="obj" href="projects/slate/" data-x="0.28" data-y="0.12" data-n="OBJ-06">
+<div class="id">OBJ-06 · <span style="color:#5aa7ff">■</span> GENAI · HACKATHON</div><div class="n">Slate</div><div class="q">Can a team of AI agents build and check an investment strategy?</div></a><a class="obj" href="projects/michelin/" data-x="0.55" data-y="0.5" data-n="OBJ-07">
+<div class="id">OBJ-07 · <span style="color:#ffb547">■</span> FORECASTING</div><div class="n">Michelin demand forecasting</div><div class="q">How much tire inventory should a distributor plan for?</div></a><a class="obj" href="projects/wfacturas/" data-x="0.36" data-y="0.5" data-n="OBJ-08">
+<div class="id">OBJ-08 · <span style="color:#3ef0a0">■</span> PRODUCT</div><div class="n">WFacturas</div><div class="q">Why do small restaurants lose hours to invoicing?</div></a><a class="obj" href="projects/votometrica/" data-x="0.16" data-y="0.24" data-n="OBJ-09">
+<div class="id">OBJ-09 · <span style="color:#3ef0a0">■</span> PRODUCT · DATA</div><div class="n">VotoMétrica</div><div class="q">How do you make public voting data easy to read?</div></a><a class="obj" href="projects/shell-livewire/" data-x="0.48" data-y="0.06" data-n="OBJ-10">
+<div class="id">OBJ-10 · <span style="color:#ff5c7a">■</span> IMPACT</div><div class="n">Shell LiveWIRE Mexico</div><div class="q">How does an accelerator prove its impact?</div></a></div>
+    <a class="all" href="projects/">→ view all as briefs</a>
   </section>
-
-  <div class="dos">
-  <section aria-labelledby="h-changelog">
-    <h2 id="h-changelog">Changelog</h2>
-    <p class="intro">My career, newest release first.</p>
-    <ol class="changelog">
-      <li class="actual">
-        <div class="version">2026, current</div>
-        <p class="cambio">Added analytics. Master of Management in Analytics, McGill University</p>
-        <p class="detalle">Python, SQL, machine learning, forecasting. Leading the Michelin capstone.</p>
-      </li>
-      <li>
-        <div class="version">2024–2026</div>
-        <p class="cambio">Project Manager, Inowu Development, Hermosillo</p>
-        <p class="detalle">Shipped software products for elections, dental labs and restaurants.</p>
-      </li>
-      <li>
-        <div class="version">2021–2023</div>
-        <p class="cambio">Project Manager, New Ventures Group, Mexico City</p>
-        <p class="detalle">Accelerated 150+ social and environmental impact businesses.</p>
-      </li>
-      <li>
-        <div class="version">2019–2020</div>
-        <p class="cambio">Internships at Swiss Re and Mikra Production Measurement</p>
-        <p class="detalle">Process improvement, data reporting and CRM setup.</p>
-      </li>
-      <li>
-        <div class="version">2016–2021</div>
-        <p class="cambio">Initial release. BBA in Strategic Management, Tecnológico de Monterrey</p>
-        <p class="detalle">Finance major, entrepreneurship minor, exchange at NEOMA in France.</p>
-      </li>
-    </ol>
-  </section>
-
-  <div>
-  <section aria-labelledby="h-voz">
-    <h2 id="h-voz">Talks and workshops</h2>
-    <ul class="lista">
-      <li><span class="f">Sept 2023</span><span>Panelist at the ANDE Annual Conference in Accra, on innovative finance for sustainable change</span></li>
-      <li><span class="f">Jan 2023</span><span>Business model and design thinking workshops for entrepreneurs in the Mesoamerican Reef Fund's MAR+Invest program, Guatemala</span></li>
-    </ul>
-  </section>
-
-  <section aria-labelledby="h-afuera">
-    <h2 id="h-afuera">Outside work</h2>
-    <p class="afuera">I run 10Ks, foster rescue dogs, go to classical concerts and read Latin American novels. I work in Spanish, English and French.</p>
-  </section>
-  </div>
-  </div>
-
+  <div class="legend"><span><i style="background:#5aa7ff"></i>ML & AI</span><span><i style="background:#ffb547"></i>Analytics</span><span><i style="background:#3ef0a0"></i>Product</span><span><i style="background:#ff5c7a"></i>Impact</span></div>
+  <div class="stat">SCAN <b id="lat">29.0729°N 110.9559°W</b><br>STATUS <b>● OPEN TO SUMMER 2027 ROLES</b></div>
 </main>
-
-<footer>
-  <div class="wrap">
-    <span>Hecho en Montréal, con raíces en Sonora.</span>
-    <a href="mailto:diana.olivangutierrez@mail.mcgill.ca">diana.olivangutierrez@mail.mcgill.ca</a>
-  </div>
-</footer>
-
+<script src="assets/field.js"></script>
+<script>
+document.querySelectorAll('.obj').forEach(a=>{
+  a.addEventListener('mouseenter',()=>{document.querySelectorAll('.obj').forEach(o=>o.classList.remove('on'));a.classList.add('on');
+    window.FIELD&&FIELD.target(+a.dataset.x,+a.dataset.y,a.dataset.n+' · LOCKED')});
+  a.addEventListener('mouseleave',()=>{a.classList.remove('on');window.FIELD&&FIELD.target()});
+});
+const L=[[29.0729,110.9559,'HERMOSILLO'],[45.5019,73.5674,'MONTRÉAL']];let li=0;
+setInterval(()=>{li^=1;document.getElementById('lat').textContent=L[li][0].toFixed(4)+'°N '+L[li][1].toFixed(4)+'°W · '+L[li][2]},3000);
+</script>
 </body>
 </html>

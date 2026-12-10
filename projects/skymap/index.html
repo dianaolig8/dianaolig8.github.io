@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SkyMap — Diana Oliván</title>
+<meta name="description" content="What do satellite images show about investment in a city&#x27;s neighbourhoods?">
+<meta property="og:title" content="SkyMap — Diana Oliván">
+<meta property="og:description" content="What do satellite images show about investment in a city&#x27;s neighbourhoods?">
+<meta name="theme-color" content="#05080c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2305080c'/%3E%3Crect x='3' y='3' width='4' height='4' fill='%233ef0a0'/%3E%3Crect x='9' y='3' width='4' height='4' fill='%23123024'/%3E%3Crect x='3' y='9' width='4' height='4' fill='%23163a2b'/%3E%3Crect x='9' y='9' width='4' height='4' fill='%23ffb547'/%3E%3C/svg%3E">
+<link rel="preload" href="../../assets/fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<canvas id="field" data-dim=".3" aria-hidden="true"></canvas>
+<header class="bar"><a class="home" href="../../">DIANA_OLIVÁN // FIELD MAP v2026.12</a><nav><a href="../../projects/" class=on>/projects</a><a href="../../about/">/about</a><a href="../../resume.pdf">/résumé</a><a href="../../contact/">/contact</a></nav></header>
+<main class="page wrap">
+  <div class="proj-head">
+    <div>
+      <div class="kicker">OBJ-01 · <span style="color:#5aa7ff">■</span> DEEP LEARNING</div>
+      <h1 class="h1">SkyMap</h1>
+      <p class="lede">What do satellite images show about investment in a city&#x27;s neighbourhoods?</p>
+    </div>
+    <div class="box meta"><div><span>ID</span><b>OBJ-01</b></div><div><span>TYPE</span><b>Deep learning</b></div><div><span>WHEN</span><b>Fall 2026</b></div><div><span>WHERE</span><b>McGill · MGSC 673</b></div><div><span>ROLE</span><b>Individual project</b></div></div>
+  </div>
+  <section class="brief" aria-label="Brief">
+    <div class="box"><div class="lab">PROBLEM</div><p>Official data on urban investment is slow and coarse, so gaps between neighbourhoods are hard to see.</p></div>
+    <div class="box"><div class="lab">FOR</div><p>Urban planners and researchers looking at inequality in Hermosillo, Mexico.</p></div>
+    <div class="box wide"><div class="lab">WHAT I DID</div><p>Trained a U-Net on OpenEarthMap to map land cover (buildings, paving, green space) from aerial imagery, then compared it with marginalization across colonias.</p></div>
+    <div class="box wide result"><div class="lab">RESULT</div><p>A neighbourhood-level map of visible urban investment.</p></div>
+    <div class="box wide"><div class="lab">TOOLS & METHODS</div><div class="tags"><span>PyTorch</span><span>U-Net</span><span>OpenEarthMap</span><span>Streamlit</span></div></div>
+  </section>
+  <div class="links"><a class="btn ghost" href="../">← all projects</a></div>
+  <nav class="pager"><a href="../shell-livewire/">◂ OBJ-10<b>Shell LiveWIRE Mexico</b></a><a href="../nobully/" style="text-align:right">OBJ-02 ▸<b>NoBully</b></a></nav>
+</main>
+<footer class="foot"><span><span class="dot"></span>Open to summer 2027 internships and full-time roles in product, analytics or consulting.</span><span>Built by hand · Montréal ⇄ Hermosillo · 2026</span></footer>
+<script src="../../assets/field.js"></script>
+</body>
+</html>
