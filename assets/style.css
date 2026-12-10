@@ -136,3 +136,8 @@ a{color:inherit}
 .btn.demo:hover{background:var(--ink);border-color:var(--ink)}
 .brief dd b{font-weight:600}
 .fig video{display:block;width:100%;height:auto;border-radius:10px;background:#000}
+.btns.top{margin-top:20px}
+.btns.top .btn{padding:8px 15px;font-size:12px}
+.list .q .bds{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px;color:inherit}
+.bd{font:normal 11px "Geist Mono",monospace;padding:2px 9px;border:1px solid #1515152a;border-radius:99px;color:var(--ink)}
+.bd.demo{background:var(--mma);border-color:var(--mma);color:#fff}
