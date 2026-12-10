@@ -1,6 +1,6 @@
 # dianaolig8.github.io
 
-Personal portfolio of Diana Oliván — product × analytics, McGill MMA.
+Personal portfolio of Diana Oliván — business strategy × analytics × AI, McGill MMA.
 
 Live at https://dianaolig8.github.io
 
