@@ -12,3 +12,5 @@ Live at https://dianaolig8.github.io
 - `resume.pdf` — add your latest résumé here
 
 Plain HTML/CSS/JS, no build step needed to publish. Pages were generated from one data file; edit the HTML directly or ask for a rebuild.
+
+The SkyMap demo lives in its own repo (dianaolig8/skymap) at /skymap/.

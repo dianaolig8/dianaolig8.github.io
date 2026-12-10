@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NoBully — Diana Oliván</title>
-<meta name="description" content="Can we flag cyberbullying before a moderator has to read it all?">
+<meta name="description" content="Can we flag cyberbullying before it spreads?">
 <meta property="og:title" content="NoBully — Diana Oliván">
-<meta property="og:description" content="Can we flag cyberbullying before a moderator has to read it all?">
+<meta property="og:description" content="Can we flag cyberbullying before it spreads?">
 <meta name="theme-color" content="#F2EEE6">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23F2EEE6'/%3E%3Cg fill='%23151515'%3E%3Crect x='3' y='3' width='3' height='3'/%3E%3Crect x='7' y='3' width='3' height='3'/%3E%3Crect x='3' y='7' width='3' height='3'/%3E%3Crect x='3' y='11' width='3' height='3'/%3E%3Crect x='7' y='11' width='3' height='3'/%3E%3Crect x='11' y='7' width='3' height='3'/%3E%3C/g%3E%3Crect x='11' y='3' width='3' height='3' fill='%23C8102E'/%3E%3C/svg%3E">
 <link rel="preload" href="../../assets/fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -18,10 +18,11 @@
   <span class="badge mma">● McGILL MMA · ACADEMIC</span>
   <div class="ptitle"><h1>NoBully</h1><canvas data-word="NoBully" data-y="0.55" data-ink="#C8102E" data-acc="#151515" aria-hidden="true"></canvas></div>
   <div class="phead">
-    <div><p class="kicker">COURSE PROJECT 02 · NLP</p><p class="lede">Can we flag cyberbullying before a moderator has to read it all?</p></div>
-    <div class="meta"><div><span>TYPE</span><b>MMA course project</b></div><div><span>COURSE</span><b>INSY 669</b></div><div><span>WHEN</span><b>Fall 2026</b></div><div><span>TEAM</span><b>Team · integration &amp; demo</b></div></div>
+    <div><p class="kicker">COURSE PROJECT 02 · NLP</p><p class="lede">Can we flag cyberbullying before it spreads?</p></div>
+    <div class="meta"><div><span>TYPE</span><b>MMA course project</b></div><div><span>COURSE</span><b>INSY 669</b></div><div><span>WHEN</span><b>Fall 2026</b></div><div><span>TEAM</span><b>Team of 6 · integration &amp; demo</b></div></div>
   </div>
-  <dl class="brief"><dt>PROBLEM</dt><dd>Moderators can&#x27;t read every message, so harmful ones slip through.</dd><dt>FOR</dt><dd>Online community moderators.</dd><dt>WHAT I DID</dt><dd>Owned integration: put the full text-classification pipeline together, built the moderator-queue demo and presented key results and limitations.</dd><dt>RESULT</dt><dd class=res>A working moderator-queue demo.</dd><dt>TOOLS</dt><dd><div class="tags"><span>Python</span><span>Text classification</span><span>NLP</span></div></dd></dl>
+  <dl class="brief"><dt>PROBLEM</dt><dd>Moderators can&#x27;t read every message, and banned-word filters miss hurtful messages that use no banned words.</dd><dt>FOR</dt><dd>Moderators of online communities, like a game chat.</dd><dt>WHAT I DID</dt><dd>Owned integration and the demo: put the text-classification pipeline together into a moderator tool. Every message is scored as it's sent, high-risk ones are hidden until a moderator decides, the moderator sees who is targeted and which team should handle it, and every decision becomes a new training label.</dd><dt>RESULT</dt><dd class=res>In our experiment, ~3,750 platform labels cut the review workload by about a third.</dd><dt>TOOLS</dt><dd><div class="tags"><span>Python</span><span>Text classification</span><span>NLP</span><span>Human-in-the-loop</span></div></dd></dl>
+  <section class="figs"><figure class="fig"><video controls playsinline preload="none" poster="../../assets/img/nobully/poster.jpg"><source src="../../assets/img/nobully/nobully-demo.mp4" type="video/mp4"></video><figcaption>The demo in one minute: 1 · detect every message as it&#x27;s sent, 2 · hide high-risk ones, 3 · a human decides, 4 · the model learns from each decision.</figcaption></figure></section>
   <div class="btns"><a class="btn ghost" href="../#projects">← all MMA projects</a></div>
   <nav class="pager"><a href="../skymap/">◂ previous<b>SkyMap</b></a><a href="../flowbridge/" style="text-align:right">next ▸<b>FlowBridge</b></a></nav>
 </main>
