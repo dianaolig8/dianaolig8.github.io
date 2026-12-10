@@ -139,5 +139,5 @@ a{color:inherit}
 .btns.top{margin-top:20px}
 .btns.top .btn{padding:8px 15px;font-size:12px}
 .list .q .bds{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px;color:inherit}
-.bd{font:normal 11px "Geist Mono",monospace;padding:2px 9px;border:1px solid #1515152a;border-radius:99px;color:var(--ink)}
-.bd.demo{background:var(--mma);border-color:var(--mma);color:#fff}
+.list .q .bds .bd{display:inline-block;margin:0;font:normal 11px "Geist Mono",monospace;padding:2px 9px;border:1px solid #1515152a;border-radius:99px;color:var(--ink)}
+.list .q .bds .bd.demo{background:var(--mma);border-color:var(--mma);color:#fff}
